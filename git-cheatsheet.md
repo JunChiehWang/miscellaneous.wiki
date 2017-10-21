@@ -64,6 +64,13 @@ Download objects and refs from another repository
 --all: Fetch all remotes
 --prune: Before fetching, remove any remote-tracking references that no longer exist on the remote.
 
+## git pull ##
+Fetch from and integrate with another repository or a local branch
+(git pull = git fetch + git merge FETCH_HEAD)
+
+## git rebase ##
+Reapply commits on top of another base tip
+
 .gitignore
 files you don't need to track
 
@@ -84,13 +91,16 @@ http://marklodato.github.io/visual-git-guide/index-en.html
 Grace:
 **git checkout master**
 make sure I am on master branch
-**git fetch --all --prune **
+**git fetch --all --prune**
 make sure my origin sync with the remote origin
 **git pull**
-{git branch xxx} create a branch
-git checkout xxx : enter that branch
-git merge master: ?? > 
-git rebase master: 
-compile and make sense ?
-git push
-git push -f 
+**git branch xxx**
+Create a branch if I need to.
+**git checkout xxx**
+Switch to that branch and modify the code ...
+**git rebase master**
+If I modified the code on my branch, after I fetch and pull the latest code,
+git rebase put my revision on the top of the latest code. 
+**compile and ...**
+compile the code and make sure that everything looks right
+**git push -f** 
