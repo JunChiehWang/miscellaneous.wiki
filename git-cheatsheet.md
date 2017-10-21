@@ -61,9 +61,12 @@ Restore file from latest (using HEAD) commit to the staging area
 files you don't need to track
 
 # Reference
-pro git book by Scott Chacon: https://git-scm.com./book/en/v2 
-visual git reference by Mark Lodato: http://marklodato.github.io/visual-git-guide/index-en.html  
-
+## pro git book by Scott Chacon: 
+https://git-scm.com./book/en/v2 
+## visual git reference by Mark Lodato: 
+http://marklodato.github.io/visual-git-guide/index-en.html  
+## git cheatsheet - An interaction from NDP software: 
+https://ndpsoftware.com/git-cheatsheet.html#loc=workspace; 
 
 
 git status ./folder
