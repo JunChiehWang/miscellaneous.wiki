@@ -1,6 +1,9 @@
 
 # Git commands
 
+## git clone https:/xxxxxxxxxx
+Clone a repository into a new directory (from the address of the remote server) 
+
 ## git init
 After you create a folder for your project, go into that folder, and
 git init creates an empty Git repository (a .git directory) or reinitialize an existing one.
