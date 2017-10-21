@@ -57,6 +57,14 @@ Restore from an earlier commit (hash:yyyy) back to working tree and staging area
 undo change of file in the staging area
 Restore file from latest (using HEAD) commit to the staging area
 
+## git branch
+List, create or delete branches
+
+## git fetch --all --prune
+Download objects and refs from another repository
+--all: Fetch all remotes
+--prune: Before fetching, remove any remote-tracking references that no longer exist on the remote.
+
 .gitignore
 files you don't need to track
 
@@ -67,11 +75,8 @@ https://git-scm.com./book/en/v2
 http://marklodato.github.io/visual-git-guide/index-en.html  
 ## git cheatsheet - An interaction from NDP software: 
 https://ndpsoftware.com/git-cheatsheet.html#loc=workspace; 
-
-
-git status ./folder
-git branch to see which branch you are
-git fetch --all --prune
+Git远程操作详解
+http://www.ruanyifeng.com/blog/2014/06/git_remote.html
 
 flow:
 git checkout master : make sure you are in master branch
