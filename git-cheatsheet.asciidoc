@@ -1,0 +1,67 @@
+
+# Git commands
+
+## git init
+Create an empty Git repository (a .git directory) or reinitialize an existing one
+
+## git config --global user.name “XXX”
+Setting your Git username for every repository on your computer
+
+## git config user.name "XXX"
+Setting your Git username for a single repository on your computer
+
+## git config --global user.email “xxx@xxxx.com”
+Config git email
+
+## git config --list
+List all git configuration 
+
+## git status
+Show the working tree status
+ 
+## git add filename
+Add the files in your local repository. This stages them for the commit.
+
+## git add .
+Add all new and modified files.
+
+## git commit -m “put comments here”
+Commit the files that you've staged in your local repository.
+
+## git log
+Show commit logs
+
+## git log -p
+Shows all changes in each commit
+
+## git diff filename
+To see the difference between files in working tree and staging area.
+
+## git diff --staged filename
+To see the difference between files in staging and history area (the most recent commit)
+
+## git rm filename
+Remove a file from working tree and staging area
+
+
+# Reference
+pro git book by Scott Chacon: https://git-scm.com./book/en/v2 
+visual git reference by Markk Lodato: http://marklodato.github.io/visual-git-guide/index-en.html  
+
+
+
+git status ./folder
+git branch to see which branch you are
+git fetch --all --prune
+
+flow:
+git checkout master : make sure you are in master branch
+git fetch : make sure your origin sync with the origin remotely
+git pull (diff between pull and fetch)
+{git branch xxx} create a branch
+git checkout xxx : enter that branch
+git merge master: ?? > 
+git rebase master: 
+compile and make sense ?
+git push
+git push -f 
