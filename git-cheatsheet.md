@@ -1,5 +1,5 @@
 
-**git commands**
+git commands
 git init:
 Create an empty Git repository (a .git directory) or reinitialize an existing one
 
