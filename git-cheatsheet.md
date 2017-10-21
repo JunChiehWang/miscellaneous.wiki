@@ -27,12 +27,16 @@ Add all new and modified files.
 
 ## git commit -m “put comments here”
 Commit the files that you've staged in your local repository.
+Without -m "xxx" => use default editor
 
 ## git log
 Show commit logs
 
 ## git log -p
 Shows all changes in each commit
+
+## git log -- filename
+See log of filename
 
 ## git diff filename
 To see the difference between files in working tree and staging area.
@@ -41,12 +45,24 @@ To see the difference between files in working tree and staging area.
 To see the difference between files in staging and history area (the most recent commit)
 
 ## git rm filename
-Remove a file from working tree and staging area
+Remove a file from ### working tree and staging area
 
+## git checkout -- filename
+Undo change of file in the working tree (file from staging to working tree)
+
+## git checkout yyyy -- filename 
+Restore from an earlier commit (hash:yyyy) back to working tree and staging area.
+
+## git reset HEAD filename
+undo change of file in the staging area
+Restore file from latest (using HEAD) commit to the staging area
+
+.gitignore
+files you don't need to track
 
 # Reference
 pro git book by Scott Chacon: https://git-scm.com./book/en/v2 
-visual git reference by Markk Lodato: http://marklodato.github.io/visual-git-guide/index-en.html  
+visual git reference by Mark Lodato: http://marklodato.github.io/visual-git-guide/index-en.html  
 
 
 
