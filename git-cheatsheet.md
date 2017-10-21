@@ -1,3 +1,17 @@
+
+**git commands**
+git init:
+Create an empty Git repository (a .git directory) or reinitialize an existing one
+
+
+ 
+
+ref:
+* pro git book by Scott Chacon: https://git-scm.com./book/en/v2 
+* visual git reference by Markk Lodato: http://marklodato.github.io/visual-git-guide/index-en.html  
+
+
+
 git status ./folder
 git branch to see which branch you are
 git fetch --all --prune
