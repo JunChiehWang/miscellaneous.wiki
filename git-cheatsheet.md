@@ -88,7 +88,9 @@ http://www.ruanyifeng.com/blog/2014/06/git_remote.html
 http://marklodato.github.io/visual-git-guide/index-en.html
 
 ## Workingflow
+
 Grace:
+
 **git checkout master**
 make sure I am on master branch
 
