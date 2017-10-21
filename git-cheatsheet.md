@@ -2,13 +2,12 @@
 # Git commands
 
 ## git init
-Create an empty Git repository (a .git directory) or reinitialize an existing one
+After you create a folder for your project, go into that folder, and
+git init creates an empty Git repository (a .git directory) or reinitialize an existing one.
 
 ## git config --global user.name “XXX”
-Setting your Git username for every repository on your computer
-
-## git config user.name "XXX"
-Setting your Git username for a single repository on your computer
+Setting your Git username for every repository on your computer.
+For a single repository, remove --global.
 
 ## git config --global user.email “xxx@xxxx.com”
 Config git email
@@ -45,13 +44,13 @@ To see the difference between files in working tree and staging area.
 To see the difference between files in staging and history area (the most recent commit)
 
 ## git rm filename
-Remove a file from ### working tree and staging area
+Remove a file from **working tree** and **staging area**.
 
 ## git checkout -- filename
 Undo change of file in the working tree (file from staging to working tree)
 
 ## git checkout yyyy -- filename 
-Restore from an earlier commit (hash:yyyy) back to working tree and staging area.
+Restore from an earlier commit (hash:yyyy) back to **working tree** and **staging area**.
 
 ## git reset HEAD filename
 undo change of file in the staging area
@@ -75,13 +74,19 @@ https://git-scm.com./book/en/v2
 http://marklodato.github.io/visual-git-guide/index-en.html  
 ## git cheatsheet - An interaction from NDP software: 
 https://ndpsoftware.com/git-cheatsheet.html#loc=workspace; 
-Git远程操作详解
+## Git远程操作详解
+![](http://image.beekka.com/blog/2014/bg2014061202.jpg)
 http://www.ruanyifeng.com/blog/2014/06/git_remote.html
+## Visualizing Git Concepts with D3
+http://marklodato.github.io/visual-git-guide/index-en.html
 
-flow:
-git checkout master : make sure you are in master branch
-git fetch : make sure your origin sync with the origin remotely
-git pull (diff between pull and fetch)
+## Workingflow
+Grace:
+**git checkout master**
+make sure I am on master branch
+**git fetch --all --prune **
+make sure my origin sync with the remote origin
+**git pull**
 {git branch xxx} create a branch
 git checkout xxx : enter that branch
 git merge master: ?? > 
