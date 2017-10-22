@@ -4,6 +4,9 @@
 ## git clone https:/xxxxxxxxxx
 Clone a repository into a new directory (from the address of the remote server) 
 
+## git remote add origin https://xxxx
+match a remote URL xxxx with a name, and your default remote is usually called origin
+
 ## git init
 After you create a folder for your project, go into that folder, and
 git init creates an empty Git repository (a .git directory) or reinitialize an existing one.
