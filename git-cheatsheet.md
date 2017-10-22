@@ -1,10 +1,10 @@
 
 # Git commands
 
-## git clone https:/xxxxxxxxxx
+## git clone https:xxxxxxxxxx
 Clone a repository into a new directory (from the address of the remote server) 
 
-## git remote add origin https://xxxx
+## git remote add origin https:xxxx
 match a remote URL xxxx with a name, and your default remote is usually called origin
 
 ## git init
