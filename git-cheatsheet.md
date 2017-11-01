@@ -52,6 +52,10 @@ To see the difference between files in staging and history area (the most recent
 ## git rm filename
 Remove a file from **working tree** and **staging area**.
 
+## git rm --cached filename
+Remove file from **staging area**, and then if you
+**git commit -m 'comments'** the file will be removed from repository
+
 ## git checkout -- filename
 Undo change of file in the working tree (file from staging to working tree)
 
